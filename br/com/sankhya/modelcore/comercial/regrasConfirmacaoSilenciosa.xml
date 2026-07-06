@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE regras>
+
+<regras>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValidacoesWMS">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesBasicas">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<!--regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesBasicasConfirmacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra-->
+	<!-- Início das validações !"S".equals(topVO.asString("COMPLEMENTO")) -->
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Bonificacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Laudo">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<!-- Início das validações if((cabVO.asInt("CODTIPOPER") != 0) && (cabVO.asInt("CODTIPOPER") == topImpressoraFiscal)) -->
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Contrato">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValorMinimoNegociacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValorMaximoNegociacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Lucro">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.DescontoCabecalhoConfirmacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.SemVenda">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Atraso">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Prazo">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesBasicasItem">
+		<entidade nome="ItemNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.LimiteCredito">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.LimiteCreditoPorMedia">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.QtdMaximaTitulosVencidos">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ConfirmacaoBonifProjeto">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.LiberacaoConfirmacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<!-- Fim das validações if((cabVO.asInt("CODTIPOPER") != 0) && (cabVO.asInt("CODTIPOPER") == topImpressoraFiscal)) -->
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Entrada">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.DataPrimeiraParcela">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.PedidoDeFrete">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.DistribuicaoJurosDescontos">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+
+	<!--  cálculo de impostos (ICMS,IPI,impostos mensais, PIS,COFINS,CSSL,etc) -->	
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ImpostosConfirmacaoNotaRegra">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	
+	<regra class="br.com.sankhya.modelcore.comercial.regras.CupomFinanceiro">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<!-- Fim das validações !"S".equals(topVO.asString("COMPLEMENTO")) -->
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ConfirmacaoDtNeg">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ConfirmacaoDtFaturamento">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<!--regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesFinanceiroConfirmacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra-->
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Bens">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.CalculoComissao">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValidacoesMetas">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.LiberacaoConfirmacaoEvento44">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.LiberacaoConfirmacaoEvento82">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.EPI">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.PrecoCusto">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.PlanejamentoProducao">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.NotaRemessa">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesGeraisFinais">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Conferencia">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesNFSe">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValorNotaMenorBaseICMS">
+		<entidade nome="CabecalhoNota" />
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VerificacoesNotaImportacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.Serie">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.VendaMinimaParceiroCidadeRegiao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+	<regra class="br.com.sankhya.modelcore.comercial.regras.ValorMinimoNegociacao">
+		<entidade nome="CabecalhoNota"/>
+	</regra>
+</regras>
